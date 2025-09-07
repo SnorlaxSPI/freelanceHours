@@ -1,9 +1,6 @@
 <?php
 
+use App\Http\Controllers\WelcomeController;
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', function () {
-    return view('welcome');
-});
-
-Route::get('/outra-rota', fn() => 'Outra rota');
+Route::get('/', WelcomeController::class);
